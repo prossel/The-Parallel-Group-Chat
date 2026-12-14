@@ -1,0 +1,334 @@
+{
+  "title": "The Parallel Group Chat",
+  "source": {
+    "name": "The_Parallel_Group_Chat_Game_Design.docx",
+    "sha256": "3e24769ca4b61165bbe95d8406da4db0f30bcf577defb078780b411215f0871e"
+  },
+  "choices": {
+    "library": {
+      "noah": {
+        "W": "“Sharing your message hurt you. I’m sorry, and I’ll ask Max to delete it. But we need to address the group too.”",
+        "U": "“I asked one person for his opinion. You got almost the whole class to leave me out. I don’t owe you an apology.”"
+      },
+      "lea": {
+        "W": "“I let the group become everyone except you. I’m sorry. I’ll move class information back and address the exclusion.”",
+        "U": "“I needed somewhere I could talk without worrying about screenshots. I’m not apologising for making another group.”"
+      }
+    },
+    "cafeteria": {
+      "noah": {
+        "WW": "“Max, delete it and ask whoever you sent it to to stop sharing it. I shouldn’t have passed it on. And this joke about me needs to stop too.”",
+        "WU": "“I’ve apologised, and I’m still the joke. Forget it. You can deal with the screenshot yourselves.”",
+        "UW": "“I didn’t think it would keep spreading. Léa, I’m sorry. Max, delete it, please, and tell me who else you sent it to.”",
+        "UU": "“I didn’t repost it. Take it up with whoever did.”"
+      },
+      "lea": {
+        "WW": "“Stop reposting my message and making jokes about Noah. I started this group, and I need to address what it’s become. Class plans go in the original chat.”",
+        "WU": "“Now everyone’s looking at my message again. I can’t deal with this. I’m keeping the group as it is.”",
+        "UW": "“I told myself this was just somewhere else to talk. But we’re singling Noah out. Stop the jokes. I’ll put class plans back in the original chat.”",
+        "UU": "“Delete my screenshot. But I’m keeping the group, and I’m not adding Noah.”"
+      }
+    }
+  },
+  "bridges": {
+    "WW": [
+      "Noah apologises. Léa acknowledges the exclusion. They agree to walk to the cafeteria together.",
+      "Léa: “Do you know whether Max sent the screenshot to anyone else?”",
+      "Noah: “No. I’ll ask him.”",
+      "The conversation is easier but unfinished. Neither knows how widely the screenshot or comments about Noah have spread. They sit beside each other when Sam waves them over."
+    ],
+    "WU": [
+      "Noah apologises and offers to contact Max. Léa keeps her distance.",
+      "Léa: “You saying sorry doesn’t mean I trust you again.”",
+      "Noah: “I understand that. But what happens with the class plans?”",
+      "Léa: “Sam can forward them.”",
+      "They head to the cafeteria separately. Noah has offered to address his part, but the exclusion continues."
+    ],
+    "UW": [
+      "Léa apologises and offers to move class information back. Noah rejects responsibility for the screenshot.",
+      "Noah: “You should have done that already.”",
+      "Léa: “Yes. But will you at least ask Max to delete my message?”",
+      "Noah: “Ask him yourself.”",
+      "Léa heads towards the cafeteria. Noah follows a few steps behind."
+    ],
+    "UU": [
+      "Each treats the other’s actions as justification for their own.",
+      "Noah: “Maybe people should see what you’re really like.”",
+      "Léa: “And that’s exactly why I didn’t want you in the group.”",
+      "Sam messages both of them: “We need to finish the presentation. Are you coming?”",
+      "They arrive separately and sit apart. Their disagreement has not stopped the practical need to work with the same classmates."
+    ]
+  },
+  "endings": {
+    "A": {
+      "title": "A first agreement",
+      "scene": [
+        "Max lowers his phone.",
+        "Max: “I sent it to Inès and Hugo. I didn’t think they’d post it.”",
+        "Noah: “Please message them.”",
+        "Max starts typing. Beside him, Léa opens the parallel group.",
+        "Léa to the group: “Leaving Noah out and making him the joke wasn’t OK. Stop sharing my screenshot and delete it if you have it. Class information goes in the original chat.”",
+        "A reply appears: “It was just a joke.”",
+        "Léa pauses, then writes: “He missed our meeting plans. And I don’t want my private messages passed around.”",
+        "Sam posts the presentation details in the original class chat.",
+        "Max: “I’ve deleted my copy and messaged them. Sorry, both of you.”",
+        "They cannot yet know whether every copy is gone. For a moment, everyone is quiet. Then Sam turns the laptop towards Noah.",
+        "Sam: “Can we check the speaking order together?”",
+        "Later, on the way to class, Léa walks beside Noah.",
+        "Léa: “I’m still upset about the screenshot.”",
+        "Noah: “I know. I’m still upset about the group.”",
+        "Léa: “Can we talk again on Monday?”",
+        "Noah nods. They complete the presentation together, with some awkward silences."
+      ],
+      "closing": [
+        "Noah’s phone lights up with a class update. This time, he receives it with everyone else. He reads it, then puts his phone away."
+      ],
+      "outcome": [
+        "Both have taken concrete steps. The group has been challenged publicly, shared information is accessible again and Max has been asked to stop the screenshot spreading. Deletion remains uncertain and trust depends on what happens next. Rejoining a private group is not required for this ending."
+      ]
+    },
+    "B": {
+      "title": "Noah takes responsibility; the exclusion remains",
+      "scene": [
+        "Noah asks Max to delete the screenshot and contact the people he sent it to. Max admits sending it to Inès and Hugo. He deletes his copy and starts messaging them.",
+        "Léa wants the screenshot removed but does not address the group’s treatment of Noah. The class information problem remains unresolved within the group.",
+        "Sam posts the presentation information in the original chat. They offer to accompany Noah to speak to the class teacher about being excluded from class arrangements.",
+        "Noah accepts the support. His apology has not secured an invitation or repaired his relationship with Léa."
+      ],
+      "closing": [
+        "Noah and Sam wait outside the teacher’s classroom. Noah has the missed messages ready on his phone."
+      ],
+      "outcome": [
+        "Noah has acted on his responsibility for the screenshot. Sam has reduced the immediate information gap and offered further help. The exclusion and the group’s behaviour still need to be addressed. Noah’s constructive action does not give him control over Léa or the class."
+      ]
+    },
+    "C": {
+      "title": "Léa takes responsibility; trust remains broken",
+      "scene": [
+        "Léa challenges the jokes in the parallel group and moves class information back to the original chat. Noah declines to help address the screenshot.",
+        "She contacts Max directly, asking him to delete the message and stop forwarding it. Sam offers to support her if it continues circulating. Deletion is not confirmed simply because she has asked for it.",
+        "Léa and Noah complete their assigned presentation tasks but keep their distance. She maintains the change to class communication."
+      ],
+      "closing": [
+        "Léa sends a class update to the original chat. Noah receives it. Their private conversation remains unanswered."
+      ],
+      "outcome": [
+        "Class information reaches Noah again and Léa has challenged the targeting. The screenshot harm and the breach of trust remain unresolved. Her action does not depend on Noah apologising or agreeing to be friends."
+      ]
+    },
+    "D": {
+      "title": "The conflict reaches the classroom",
+      "scene": [
+        "Noah pushes his chair back. Léa pulls her bag onto her lap.",
+        "Sam: “We still need everyone to get the class plans.”",
+        "Neither answers. Max turns his phone face down. A notification sounds a moment later. The screenshot continues to attract comments, and class arrangements remain split between chats.",
+        "They finish preparing in short, practical sentences. Noah checks his slides without speaking to Léa.",
+        "During the presentation, Max gestures for Noah to start.",
+        "Noah: “I thought Inès was first?”",
+        "Max: “We changed the order yesterday.”",
+        "Noah looks towards Léa, then back at the projected slide. He finds his place and begins, but misses the explanation Inès was supposed to give before his diagram.",
+        "Afterwards, someone behind Léa whispers a phrase from her private message. She turns sharply.",
+        "Léa: “Will you stop?”",
+        "The teacher looks up. Later, Sam stays behind and explains about the screenshot, the parallel group and the missed plans.",
+        "The teacher arranges separate conversations with Noah and Léa and tells the class that presentation instructions will go in one shared place."
+      ],
+      "closing": [
+        "Noah and Léa leave class separately. Each has been asked to come back for a conversation. The conflict remains unresolved; other people have begun to intervene."
+      ],
+      "outcome": [
+        "The classmates’ behaviour has reached the classroom and an adult is now involved. Help has begun, but neither trust nor the screenshot problem is magically resolved. Adult support is not presented as a punishment or proof that the player has failed."
+      ]
+    }
+  },
+  "routes": [
+    {
+      "id": 1,
+      "initial": "WW",
+      "changes": "Neither",
+      "text": "Their private agreement becomes public action when classmates test it. They act consistently, although trust remains unsettled.",
+      "ending": "A"
+    },
+    {
+      "id": 2,
+      "initial": "WW",
+      "changes": "Noah",
+      "text": "Further humiliation makes Noah abandon his offer. Léa follows through despite his withdrawal.",
+      "ending": "C"
+    },
+    {
+      "id": 3,
+      "initial": "WW",
+      "changes": "Léa",
+      "text": "Seeing her message circulate again overwhelms Léa. Noah follows through despite her withdrawal.",
+      "ending": "B"
+    },
+    {
+      "id": 4,
+      "initial": "WW",
+      "changes": "Both",
+      "text": "A hopeful conversation collapses when the wider group becomes involved. Their apologies remain part of the history.",
+      "ending": "D"
+    },
+    {
+      "id": 5,
+      "initial": "WU",
+      "changes": "Neither",
+      "text": "Noah addresses the screenshot. Léa continues to defend the group and leaves the exclusion unresolved.",
+      "ending": "B"
+    },
+    {
+      "id": 6,
+      "initial": "WU",
+      "changes": "Noah",
+      "text": "Noah receives no support from Léa, and the new joke ends his willingness to engage. Neither follows through.",
+      "ending": "D"
+    },
+    {
+      "id": 7,
+      "initial": "WU",
+      "changes": "Léa",
+      "text": "Seeing the targeting helps Léa recognise the harm. She joins Noah in taking responsibility.",
+      "ending": "A"
+    },
+    {
+      "id": 8,
+      "initial": "WU",
+      "changes": "Both",
+      "text": "Léa acknowledges the exclusion just as Noah gives up. Their readiness passes without meeting.",
+      "ending": "C"
+    },
+    {
+      "id": 9,
+      "initial": "UW",
+      "changes": "Neither",
+      "text": "Léa addresses the exclusion. Noah continues to dismiss his part in the screenshot’s spread.",
+      "ending": "C"
+    },
+    {
+      "id": 10,
+      "initial": "UW",
+      "changes": "Noah",
+      "text": "Seeing the screenshot circulate helps Noah recognise the harm. Both now act to address it.",
+      "ending": "A"
+    },
+    {
+      "id": 11,
+      "initial": "UW",
+      "changes": "Léa",
+      "text": "Léa abandons her offer when the exposure continues. Neither takes steps to repair the situation.",
+      "ending": "D"
+    },
+    {
+      "id": 12,
+      "initial": "UW",
+      "changes": "Both",
+      "text": "Noah finally acknowledges the screenshot as Léa retreats from addressing the group.",
+      "ending": "B"
+    },
+    {
+      "id": 13,
+      "initial": "UU",
+      "changes": "Neither",
+      "text": "Both continue using the other’s behaviour to justify their own. The practical and social problems continue.",
+      "ending": "D"
+    },
+    {
+      "id": 14,
+      "initial": "UU",
+      "changes": "Noah",
+      "text": "Noah breaks the stalemate over the screenshot. Léa maintains the exclusion.",
+      "ending": "B"
+    },
+    {
+      "id": 15,
+      "initial": "UU",
+      "changes": "Léa",
+      "text": "Léa breaks the stalemate over the group. Noah maintains his refusal.",
+      "ending": "C"
+    },
+    {
+      "id": 16,
+      "initial": "UU",
+      "changes": "Both",
+      "text": "The public incident makes the consequences harder to dismiss. Both reconsider and begin taking responsibility.",
+      "ending": "A"
+    }
+  ],
+  "intro": [
+    "Friday, 7:35 — Outside the school library",
+    "Noah and Léa, both 14, meet before their science presentation.",
+    "After an argument, Noah forwarded Léa’s private message to Max. Léa then created another group chat. Almost the whole class joined, leaving Noah out. Now homework information and meeting plans circulate there while Noah’s questions in the original chat go unanswered.",
+    "Last night, Sam told Noah about the group and helped arrange this meeting.",
+    "Léa puts her phone in her pocket.",
+    "Léa: “I made the group after you sent my private message to Max. Then almost everyone joined.”",
+    "Noah: “And nobody thought to tell me?”",
+    "You control both characters. Choose their first responses below. Each will have one opportunity to change their mind later. Selecting Stop the game in either question ends the game."
+  ],
+  "setting": [
+    "It is Friday morning. The class has a science presentation, and Noah has been preparing with Sam, Inès and Max.",
+    "Earlier in the week, Noah and Léa argued. Noah was angry and sent a screenshot of Léa’s private message to Max because he wanted Max’s opinion. Léa felt exposed when Max referred to it at lunch.",
+    "Léa created a parallel group chat on Monday. Almost the whole class moved there, leaving Noah out. The original class chat became quiet. Homework information, social plans and presentation arrangements began circulating in the new group.",
+    "The established Thursday snapshot has 21 of 24 classmates in the parallel group. Its name is “Class 3B — no drama” with a shushing emoji. The exclusion concerns both belonging and access to shared class information.",
+    "Noah’s question about meeting in the library at 8:00 went unanswered. Sam eventually told him that the science team was meeting in the cafeteria at 7:45 and explained the existence of the other chat. Sam then spoke to Léa, helping arrange a meeting with Noah outside the library at 7:35."
+  ],
+  "cafeteria": [
+    "Friday, shortly before the 7:45 science meeting",
+    "Max is looking at his phone.",
+    "Max: “Someone’s posted the screenshot again.”",
+    "He turns the screen towards them. Another student has reposted Léa’s private message in the parallel group, followed by:",
+    "“Careful, Noah will leak this chat too 😂”",
+    "Two people have reacted with laughing emojis. Another student has written, “Can we stop?”",
+    "Léa reaches towards the phone, then pulls her hand back. Noah notices that several classmates are watching him; one quickly looks away.",
+    "Sam: “That’s Léa’s private message. And we’re still talking about Noah in a group he isn’t in.”"
+  ],
+  "prompts": [
+    "“What did each character manage to change, and what still depended on someone else?”",
+    "“What made a character maintain or change their position at the cafeteria?”",
+    "“What changed when only one person was willing to repair?”",
+    "“What could Sam, Max or the other classmates have done sooner?”",
+    "“What is the difference between an apology, a concrete action and restored trust?”",
+    "“How did moving class information help, even without an invitation to the group?”"
+  ],
+  "cast": [
+    {
+      "name": "Noah",
+      "knowledge": "Knows he shared Léa’s private message and has now discovered the group. Wants to understand and challenge being left out.",
+      "role": "Player controls whether he acknowledges and acts on the screenshot harm."
+    },
+    {
+      "name": "Léa",
+      "knowledge": "Created the group after feeling betrayed. Knows it has grown far beyond a small friends’ chat.",
+      "role": "Player controls whether she acknowledges and addresses the exclusion."
+    },
+    {
+      "name": "Sam",
+      "knowledge": "In both chats; Noah’s science partner. Previously stayed silent, then helped Noah learn what happened.",
+      "role": "Bystander who can share information, challenge the situation and seek support."
+    },
+    {
+      "name": "Max",
+      "knowledge": "Received Noah’s screenshot and passed it to Inès and Hugo. Participates in the parallel group.",
+      "role": "Connects the original privacy breach with its continued circulation."
+    },
+    {
+      "name": "Inès",
+      "knowledge": "In the science team and parallel group; earlier suggested that someone should tell Noah about the meeting.",
+      "role": "Shows that classmates can notice a problem without resolving it."
+    },
+    {
+      "name": "Hugo",
+      "knowledge": "One of the people Max sent the screenshot to.",
+      "role": "Supporting character in the screenshot’s circulation; the reposter is not identified."
+    },
+    {
+      "name": "Classmates",
+      "knowledge": "Some laugh, some watch, one asks the group to stop.",
+      "role": "Make the social pressure visible."
+    },
+    {
+      "name": "Teacher",
+      "knowledge": "Becomes involved in endings where support or intervention is needed.",
+      "role": "Helps establish shared communication and further conversations."
+    }
+  ]
+}

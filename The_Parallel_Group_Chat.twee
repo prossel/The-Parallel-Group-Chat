@@ -1,0 +1,442 @@
+:: StoryTitle
+The Parallel Group Chat
+
+:: StoryData
+{
+  "ifid": "9E2C6394-820A-4AEC-9F7D-594B7D077253",
+  "format": "SugarCube",
+  "format-version": "2.37.3",
+  "start": "Start",
+  "tag-colors": {}
+}
+
+:: StoryStylesheet [stylesheet]
+:root{--ink:#263832;--muted:#5d6a63;--paper:#faf8f2;--white:#fffefa;--line:#d9dfd5;--green:#2c5847;--pale:#eaf0e7;--clay:#a34834;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 var(--sans)}button,input,textarea{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible,textarea:focus-visible{outline:3px solid #b25537;outline-offset:5px}button:disabled{opacity:.5;cursor:default}::selection{background:#dce8d4}#ui-bar,#story-title,#story-caption,#story-author{display:none!important}#story{margin:0!important}#passages{max-width:none!important;margin:0!important}.passage{padding:0!important}tw-storydata{display:none}.pgc-shell{max-width:1120px;margin:auto;padding:0 34px 55px}.topbar{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:25px 0;border-bottom:1px solid var(--line)}.brand{font-size:11px;letter-spacing:.16em;font-weight:700;display:flex;align-items:center;gap:12px}.mark{width:28px;height:28px;border:1px solid var(--green);border-radius:50%;display:inline-grid;place-items:center;font:italic 22px var(--serif);letter-spacing:0}.stop-top{background:none;border:1px solid #c9cfc5;border-radius:30px;padding:7px 15px;color:var(--muted);font-size:12px;white-space:nowrap}.stop-top:hover{color:var(--clay);border-color:var(--clay)}.progress{display:flex;gap:26px;margin:26px 0 32px;color:#727b72;font-size:11px;letter-spacing:.09em;text-transform:uppercase}.progress span{padding-bottom:7px;border-bottom:2px solid transparent}.progress span.active{color:var(--green);border-color:var(--green);font-weight:700}.hero{max-width:760px;padding:44px 0 20px}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.17em;font-weight:650;color:var(--muted);margin:0 0 12px}.hero h1{font:normal clamp(46px,7vw,79px)/1.06 var(--serif);letter-spacing:-.045em;margin:0 0 26px;max-width:720px}.hero .lead{font-size:19px;line-height:1.7;max-width:610px;color:var(--muted)}.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;border-top:1px solid var(--line);margin:32px 0;padding-top:27px}.intro-grid h2{font:normal 24px var(--serif);margin:0 0 12px}.intro-grid p{font-size:15px;color:var(--muted)}.button-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:28px 0}.primary,.secondary{border:1px solid var(--green);border-radius:7px;padding:12px 22px;line-height:1.5;text-decoration:none;font-weight:600;font-size:14px}.primary{background:var(--green);color:white}.primary:hover{background:#214536}.secondary{background:transparent;color:var(--green)}.secondary:hover{background:var(--pale)}.scene-heading{font:normal clamp(34px,5vw,49px)/1.15 var(--serif);letter-spacing:-.025em;margin:0 0 23px}.story{max-width:720px}.story p{margin:0 0 16px}.story .dialogue{border-left:2px solid #b9c9b4;padding-left:19px;margin:20px 0}.speaker{display:block;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:5px}.scene-divider{width:40px;border:0;border-top:1px solid #9aac96;margin:33px 0}.note{font-size:14px;line-height:1.7;color:var(--muted);max-width:720px}.decision-title{font:normal 29px var(--serif);margin:38px 0 5px}.choices-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:25px}fieldset{padding:0;border:0;margin:0;min-width:0}legend{font:normal 25px var(--serif);padding:0 0 17px}.character-tag{display:inline-grid;place-items:center;width:30px;height:30px;background:var(--pale);border-radius:50%;font:600 13px var(--sans);margin-right:9px;vertical-align:3px}label.option{display:flex;gap:13px;align-items:flex-start;background:var(--white);border:1px solid var(--line);border-radius:9px;padding:19px 18px;margin-bottom:12px;cursor:pointer;font-size:15px;line-height:1.65;transition:border-color .12s,background .12s}label.option:hover{border-color:#80977a}label.option:has(input:checked){border-color:var(--green);background:var(--pale);box-shadow:inset 0 0 0 1px var(--green)}label.option input{accent-color:var(--green);margin:6px 0 0;flex-shrink:0;width:17px;height:17px}label.option.exit-option{background:transparent;padding:11px 18px;color:var(--muted);font-size:13px}.form-footer{display:flex;justify-content:space-between;align-items:center;gap:20px;margin:20px 0 0;border-top:1px solid var(--line);padding-top:21px}.form-footer p{font-size:12px;color:var(--muted);max-width:420px;margin:0}.error{color:var(--clay);font-size:14px;margin:10px 0}.chat{max-width:540px;border:1px solid var(--line);border-radius:12px;background:var(--white);margin:23px 0 26px;overflow:hidden}.chat-head{padding:12px 19px;background:#eef0e9;border-bottom:1px solid var(--line);font-size:12px;font-weight:650;letter-spacing:.02em}.chat-body{padding:20px}.chat-bubble{background:#e9eee3;border-radius:2px 13px 13px 13px;padding:13px 16px;font-size:16px;line-height:1.55;margin:0 0 9px}.reactions{font-size:12px;color:var(--muted);margin:0 0 16px}.chat-reply{padding:9px 14px;border:1px solid var(--line);border-radius:12px;background:white;font-size:14px;max-width:190px;margin:0}.selection-reveal{display:grid;grid-template-columns:1fr 1fr;gap:25px;margin-bottom:35px;padding:23px 0;border-bottom:1px solid var(--line)}.selection-reveal p{font-size:14px;line-height:1.7;margin:0}.selection-reveal .speaker{margin-bottom:8px}.ending-label{color:var(--green);font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:650;margin-bottom:12px}.closing{font:italic 22px/1.65 var(--serif);margin-top:27px!important}.outcome{margin:35px 0;padding-top:22px;border-top:1px solid var(--line)}.outcome h2,.end-menu h2{font:normal 27px var(--serif);margin:0 0 15px}.outcome p{font-size:15px;color:var(--muted)}.end-menu{margin:34px 0}.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:720px}.menu-grid button{text-align:left;background:var(--white);border:1px solid var(--line);padding:18px;border-radius:8px;font-size:14px;color:var(--ink)}.menu-grid button:hover{border-color:var(--green);background:var(--pale)}details{border-top:1px solid var(--line);padding:18px 0;max-width:780px}summary{cursor:pointer;font-weight:600;font-size:14px}details p{font-size:14px;color:var(--muted)}.cast-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px 30px}.cast-grid h3{margin:15px 0 2px;font:normal 23px var(--serif)}.cast-grid p{font-size:13px;margin:0}.notice{font-size:13px;color:var(--green);margin:0 0 25px}.compare{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin:28px 0;max-width:850px}.compare section{padding:20px;border:1px solid var(--line);border-radius:8px;background:var(--white)}.compare h2{font:normal 24px/1.3 var(--serif);margin:10px 0 18px}.compare p{font-size:14px}.compare .eyebrow{font-size:10px}.discussion-list{max-width:760px;padding-left:24px}.discussion-list li{margin:0 0 22px;padding-left:8px}.stopped{max-width:700px;padding:90px 0}.stopped h1{font:normal 44px var(--serif);margin-bottom:20px}.stopped p{color:var(--muted)}.footer{border-top:1px solid var(--line);margin-top:45px;padding-top:16px;color:var(--muted);font-size:10px;letter-spacing:.07em;text-transform:uppercase}.skip-link{position:fixed;top:-80px;left:15px;z-index:999;background:white;color:var(--green);padding:10px}.skip-link:focus{top:10px}h1:focus{outline:none}.route-reflection{font-size:17px;line-height:1.8;max-width:700px}.muted{color:var(--muted)}
+@media(max-width:700px){body{font-size:16px}.pgc-shell{padding:0 22px 35px}.topbar{padding:19px 0}.brand{font-size:9px;letter-spacing:.1em;gap:8px}.mark{width:25px;height:25px}.stop-top{font-size:11px;padding:6px 10px}.progress{gap:17px;margin:22px 0 27px;font-size:9px}.hero{padding-top:25px}.hero h1{font-size:53px}.hero .lead{font-size:17px}.choices-grid,.intro-grid,.selection-reveal,.menu-grid,.compare,.cast-grid{grid-template-columns:1fr}.choices-grid{gap:20px}.intro-grid{gap:16px}.selection-reveal{gap:20px}.form-footer{align-items:flex-start;flex-direction:column}.form-footer button{width:100%}.scene-heading{font-size:36px}.compare{gap:15px}label.option{padding:17px}.story .dialogue{padding-left:14px}.footer{line-height:1.8}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+
+:: StoryScript [script]
+window.PGC_STORY = {"title": "The Parallel Group Chat", "source": {"name": "The_Parallel_Group_Chat_Game_Design.docx", "sha256": "3e24769ca4b61165bbe95d8406da4db0f30bcf577defb078780b411215f0871e"}, "choices": {"library": {"noah": {"W": "“Sharing your message hurt you. I’m sorry, and I’ll ask Max to delete it. But we need to address the group too.”", "U": "“I asked one person for his opinion. You got almost the whole class to leave me out. I don’t owe you an apology.”"}, "lea": {"W": "“I let the group become everyone except you. I’m sorry. I’ll move class information back and address the exclusion.”", "U": "“I needed somewhere I could talk without worrying about screenshots. I’m not apologising for making another group.”"}}, "cafeteria": {"noah": {"WW": "“Max, delete it and ask whoever you sent it to to stop sharing it. I shouldn’t have passed it on. And this joke about me needs to stop too.”", "WU": "“I’ve apologised, and I’m still the joke. Forget it. You can deal with the screenshot yourselves.”", "UW": "“I didn’t think it would keep spreading. Léa, I’m sorry. Max, delete it, please, and tell me who else you sent it to.”", "UU": "“I didn’t repost it. Take it up with whoever did.”"}, "lea": {"WW": "“Stop reposting my message and making jokes about Noah. I started this group, and I need to address what it’s become. Class plans go in the original chat.”", "WU": "“Now everyone’s looking at my message again. I can’t deal with this. I’m keeping the group as it is.”", "UW": "“I told myself this was just somewhere else to talk. But we’re singling Noah out. Stop the jokes. I’ll put class plans back in the original chat.”", "UU": "“Delete my screenshot. But I’m keeping the group, and I’m not adding Noah.”"}}}, "bridges": {"WW": ["Noah apologises. Léa acknowledges the exclusion. They agree to walk to the cafeteria together.", "Léa: “Do you know whether Max sent the screenshot to anyone else?”", "Noah: “No. I’ll ask him.”", "The conversation is easier but unfinished. Neither knows how widely the screenshot or comments about Noah have spread. They sit beside each other when Sam waves them over."], "WU": ["Noah apologises and offers to contact Max. Léa keeps her distance.", "Léa: “You saying sorry doesn’t mean I trust you again.”", "Noah: “I understand that. But what happens with the class plans?”", "Léa: “Sam can forward them.”", "They head to the cafeteria separately. Noah has offered to address his part, but the exclusion continues."], "UW": ["Léa apologises and offers to move class information back. Noah rejects responsibility for the screenshot.", "Noah: “You should have done that already.”", "Léa: “Yes. But will you at least ask Max to delete my message?”", "Noah: “Ask him yourself.”", "Léa heads towards the cafeteria. Noah follows a few steps behind."], "UU": ["Each treats the other’s actions as justification for their own.", "Noah: “Maybe people should see what you’re really like.”", "Léa: “And that’s exactly why I didn’t want you in the group.”", "Sam messages both of them: “We need to finish the presentation. Are you coming?”", "They arrive separately and sit apart. Their disagreement has not stopped the practical need to work with the same classmates."]}, "endings": {"A": {"title": "A first agreement", "scene": ["Max lowers his phone.", "Max: “I sent it to Inès and Hugo. I didn’t think they’d post it.”", "Noah: “Please message them.”", "Max starts typing. Beside him, Léa opens the parallel group.", "Léa to the group: “Leaving Noah out and making him the joke wasn’t OK. Stop sharing my screenshot and delete it if you have it. Class information goes in the original chat.”", "A reply appears: “It was just a joke.”", "Léa pauses, then writes: “He missed our meeting plans. And I don’t want my private messages passed around.”", "Sam posts the presentation details in the original class chat.", "Max: “I’ve deleted my copy and messaged them. Sorry, both of you.”", "They cannot yet know whether every copy is gone. For a moment, everyone is quiet. Then Sam turns the laptop towards Noah.", "Sam: “Can we check the speaking order together?”", "Later, on the way to class, Léa walks beside Noah.", "Léa: “I’m still upset about the screenshot.”", "Noah: “I know. I’m still upset about the group.”", "Léa: “Can we talk again on Monday?”", "Noah nods. They complete the presentation together, with some awkward silences."], "closing": ["Noah’s phone lights up with a class update. This time, he receives it with everyone else. He reads it, then puts his phone away."], "outcome": ["Both have taken concrete steps. The group has been challenged publicly, shared information is accessible again and Max has been asked to stop the screenshot spreading. Deletion remains uncertain and trust depends on what happens next. Rejoining a private group is not required for this ending."]}, "B": {"title": "Noah takes responsibility; the exclusion remains", "scene": ["Noah asks Max to delete the screenshot and contact the people he sent it to. Max admits sending it to Inès and Hugo. He deletes his copy and starts messaging them.", "Léa wants the screenshot removed but does not address the group’s treatment of Noah. The class information problem remains unresolved within the group.", "Sam posts the presentation information in the original chat. They offer to accompany Noah to speak to the class teacher about being excluded from class arrangements.", "Noah accepts the support. His apology has not secured an invitation or repaired his relationship with Léa."], "closing": ["Noah and Sam wait outside the teacher’s classroom. Noah has the missed messages ready on his phone."], "outcome": ["Noah has acted on his responsibility for the screenshot. Sam has reduced the immediate information gap and offered further help. The exclusion and the group’s behaviour still need to be addressed. Noah’s constructive action does not give him control over Léa or the class."]}, "C": {"title": "Léa takes responsibility; trust remains broken", "scene": ["Léa challenges the jokes in the parallel group and moves class information back to the original chat. Noah declines to help address the screenshot.", "She contacts Max directly, asking him to delete the message and stop forwarding it. Sam offers to support her if it continues circulating. Deletion is not confirmed simply because she has asked for it.", "Léa and Noah complete their assigned presentation tasks but keep their distance. She maintains the change to class communication."], "closing": ["Léa sends a class update to the original chat. Noah receives it. Their private conversation remains unanswered."], "outcome": ["Class information reaches Noah again and Léa has challenged the targeting. The screenshot harm and the breach of trust remain unresolved. Her action does not depend on Noah apologising or agreeing to be friends."]}, "D": {"title": "The conflict reaches the classroom", "scene": ["Noah pushes his chair back. Léa pulls her bag onto her lap.", "Sam: “We still need everyone to get the class plans.”", "Neither answers. Max turns his phone face down. A notification sounds a moment later. The screenshot continues to attract comments, and class arrangements remain split between chats.", "They finish preparing in short, practical sentences. Noah checks his slides without speaking to Léa.", "During the presentation, Max gestures for Noah to start.", "Noah: “I thought Inès was first?”", "Max: “We changed the order yesterday.”", "Noah looks towards Léa, then back at the projected slide. He finds his place and begins, but misses the explanation Inès was supposed to give before his diagram.", "Afterwards, someone behind Léa whispers a phrase from her private message. She turns sharply.", "Léa: “Will you stop?”", "The teacher looks up. Later, Sam stays behind and explains about the screenshot, the parallel group and the missed plans.", "The teacher arranges separate conversations with Noah and Léa and tells the class that presentation instructions will go in one shared place."], "closing": ["Noah and Léa leave class separately. Each has been asked to come back for a conversation. The conflict remains unresolved; other people have begun to intervene."], "outcome": ["The classmates’ behaviour has reached the classroom and an adult is now involved. Help has begun, but neither trust nor the screenshot problem is magically resolved. Adult support is not presented as a punishment or proof that the player has failed."]}}, "routes": [{"id": 1, "initial": "WW", "changes": "Neither", "text": "Their private agreement becomes public action when classmates test it. They act consistently, although trust remains unsettled.", "ending": "A"}, {"id": 2, "initial": "WW", "changes": "Noah", "text": "Further humiliation makes Noah abandon his offer. Léa follows through despite his withdrawal.", "ending": "C"}, {"id": 3, "initial": "WW", "changes": "Léa", "text": "Seeing her message circulate again overwhelms Léa. Noah follows through despite her withdrawal.", "ending": "B"}, {"id": 4, "initial": "WW", "changes": "Both", "text": "A hopeful conversation collapses when the wider group becomes involved. Their apologies remain part of the history.", "ending": "D"}, {"id": 5, "initial": "WU", "changes": "Neither", "text": "Noah addresses the screenshot. Léa continues to defend the group and leaves the exclusion unresolved.", "ending": "B"}, {"id": 6, "initial": "WU", "changes": "Noah", "text": "Noah receives no support from Léa, and the new joke ends his willingness to engage. Neither follows through.", "ending": "D"}, {"id": 7, "initial": "WU", "changes": "Léa", "text": "Seeing the targeting helps Léa recognise the harm. She joins Noah in taking responsibility.", "ending": "A"}, {"id": 8, "initial": "WU", "changes": "Both", "text": "Léa acknowledges the exclusion just as Noah gives up. Their readiness passes without meeting.", "ending": "C"}, {"id": 9, "initial": "UW", "changes": "Neither", "text": "Léa addresses the exclusion. Noah continues to dismiss his part in the screenshot’s spread.", "ending": "C"}, {"id": 10, "initial": "UW", "changes": "Noah", "text": "Seeing the screenshot circulate helps Noah recognise the harm. Both now act to address it.", "ending": "A"}, {"id": 11, "initial": "UW", "changes": "Léa", "text": "Léa abandons her offer when the exposure continues. Neither takes steps to repair the situation.", "ending": "D"}, {"id": 12, "initial": "UW", "changes": "Both", "text": "Noah finally acknowledges the screenshot as Léa retreats from addressing the group.", "ending": "B"}, {"id": 13, "initial": "UU", "changes": "Neither", "text": "Both continue using the other’s behaviour to justify their own. The practical and social problems continue.", "ending": "D"}, {"id": 14, "initial": "UU", "changes": "Noah", "text": "Noah breaks the stalemate over the screenshot. Léa maintains the exclusion.", "ending": "B"}, {"id": 15, "initial": "UU", "changes": "Léa", "text": "Léa breaks the stalemate over the group. Noah maintains his refusal.", "ending": "C"}, {"id": 16, "initial": "UU", "changes": "Both", "text": "The public incident makes the consequences harder to dismiss. Both reconsider and begin taking responsibility.", "ending": "A"}], "intro": ["Friday, 7:35 — Outside the school library", "Noah and Léa, both 14, meet before their science presentation.", "After an argument, Noah forwarded Léa’s private message to Max. Léa then created another group chat. Almost the whole class joined, leaving Noah out. Now homework information and meeting plans circulate there while Noah’s questions in the original chat go unanswered.", "Last night, Sam told Noah about the group and helped arrange this meeting.", "Léa puts her phone in her pocket.", "Léa: “I made the group after you sent my private message to Max. Then almost everyone joined.”", "Noah: “And nobody thought to tell me?”", "You control both characters. Choose their first responses below. Each will have one opportunity to change their mind later. Selecting Stop the game in either question ends the game."], "setting": ["It is Friday morning. The class has a science presentation, and Noah has been preparing with Sam, Inès and Max.", "Earlier in the week, Noah and Léa argued. Noah was angry and sent a screenshot of Léa’s private message to Max because he wanted Max’s opinion. Léa felt exposed when Max referred to it at lunch.", "Léa created a parallel group chat on Monday. Almost the whole class moved there, leaving Noah out. The original class chat became quiet. Homework information, social plans and presentation arrangements began circulating in the new group.", "The established Thursday snapshot has 21 of 24 classmates in the parallel group. Its name is “Class 3B — no drama” with a shushing emoji. The exclusion concerns both belonging and access to shared class information.", "Noah’s question about meeting in the library at 8:00 went unanswered. Sam eventually told him that the science team was meeting in the cafeteria at 7:45 and explained the existence of the other chat. Sam then spoke to Léa, helping arrange a meeting with Noah outside the library at 7:35."], "cafeteria": ["Friday, shortly before the 7:45 science meeting", "Max is looking at his phone.", "Max: “Someone’s posted the screenshot again.”", "He turns the screen towards them. Another student has reposted Léa’s private message in the parallel group, followed by:", "“Careful, Noah will leak this chat too 😂”", "Two people have reacted with laughing emojis. Another student has written, “Can we stop?”", "Léa reaches towards the phone, then pulls her hand back. Noah notices that several classmates are watching him; one quickly looks away.", "Sam: “That’s Léa’s private message. And we’re still talking about Noah in a group he isn’t in.”"], "prompts": ["“What did each character manage to change, and what still depended on someone else?”", "“What made a character maintain or change their position at the cafeteria?”", "“What changed when only one person was willing to repair?”", "“What could Sam, Max or the other classmates have done sooner?”", "“What is the difference between an apology, a concrete action and restored trust?”", "“How did moving class information help, even without an invitation to the group?”"], "cast": [{"name": "Noah", "knowledge": "Knows he shared Léa’s private message and has now discovered the group. Wants to understand and challenge being left out.", "role": "Player controls whether he acknowledges and acts on the screenshot harm."}, {"name": "Léa", "knowledge": "Created the group after feeling betrayed. Knows it has grown far beyond a small friends’ chat.", "role": "Player controls whether she acknowledges and addresses the exclusion."}, {"name": "Sam", "knowledge": "In both chats; Noah’s science partner. Previously stayed silent, then helped Noah learn what happened.", "role": "Bystander who can share information, challenge the situation and seek support."}, {"name": "Max", "knowledge": "Received Noah’s screenshot and passed it to Inès and Hugo. Participates in the parallel group.", "role": "Connects the original privacy breach with its continued circulation."}, {"name": "Inès", "knowledge": "In the science team and parallel group; earlier suggested that someone should tell Noah about the meeting.", "role": "Shows that classmates can notice a problem without resolving it."}, {"name": "Hugo", "knowledge": "One of the people Max sent the screenshot to.", "role": "Supporting character in the screenshot’s circulation; the reposter is not identified."}, {"name": "Classmates", "knowledge": "Some laugh, some watch, one asks the group to stop.", "role": "Make the social pressure visible."}, {"name": "Teacher", "knowledge": "Becomes involved in endings where support or intervention is needed.", "role": "Helps establish shared communication and further conversations."}]};
+/* The Parallel Group Chat. All story content is drawn from the supplied GDD.
+   Runs as a SugarCube 2 custom macro and as an offline HTML player. */
+(function () {
+  'use strict';
+  const story = window.PGC_STORY;
+  const inTwine = typeof Macro !== 'undefined' && typeof State !== 'undefined' && typeof Engine !== 'undefined';
+  let offlineState = null;
+  let offlineRoot = null;
+  let currentRoot = null;
+  const session = { current: null, previous: null };
+  const sceneMap = { Start: ['start'], Library: ['library'], Cafeteria: ['cafeteria'], Discussion: ['discussion'], Stopped: ['stopped'] };
+  for (const key of ['WW', 'WU', 'UW', 'UU']) sceneMap['Bridge ' + key] = ['bridge', key];
+  for (const row of story.routes) sceneMap['Route ' + String(row.id).padStart(2, '0')] = ['route', row.id];
+  for (const key of 'ABCD') sceneMap['Ending ' + key] = ['ending', key];
+
+  function fresh() {
+    return { scene: 'start', initial: { noah: null, lea: null }, final: { noah: null, lea: null }, changes: { noah: 0, lea: 0 }, route: null, ending: null, checkpoint: null, recorded: false, notice: '' };
+  }
+  function state() {
+    if (inTwine) {
+      if (!State.variables.pgc) State.variables.pgc = fresh();
+      return State.variables.pgc;
+    }
+    if (!offlineState) offlineState = fresh();
+    return offlineState;
+  }
+  function put(value) { if (inTwine) State.variables.pgc = value; else offlineState = value; }
+  const escape = text => String(text).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  function para(text) {
+    const match = String(text).match(/^(Léa to the group|Léa|Noah|Max|Sam(?: messages both of them)?): (.*)$/);
+    if (match) return '<p class="dialogue"><span class="speaker">' + escape(match[1]) + '</span>' + escape(match[2]) + '</p>';
+    return '<p>' + escape(text) + '</p>';
+  }
+  const paragraphs = lines => lines.map(para).join('');
+  const button = (label, action, className = 'secondary') => '<button type="button" class="' + className + '" data-action="' + action + '">' + escape(label) + '</button>';
+  function shell(content, step, stopped = false) {
+    return '<div class="pgc-shell"><a class="skip-link" href="#game-content">Skip to story</a><header class="topbar"><div class="brand"><span class="mark" aria-hidden="true">p</span>FROM PLAY TO PREVENTION</div>' + (stopped ? '' : button('Stop the game', 'stop', 'stop-top')) + '</header>' + (step ? '<nav class="progress" aria-label="Story progress">' + ['Library', 'Cafeteria', 'Aftermath'].map((label, i) => '<span' + (step === i + 1 ? ' class="active" aria-current="step"' : '') + '>0' + (i + 1) + ' / ' + label + '</span>').join('') + '</nav>' : '') + '<div id="game-content">' + content + '</div>' + (stopped ? '' : '<footer class="footer">The Parallel Group Chat &nbsp; / &nbsp; A story about choices and their consequences</footer>') + '</div>';
+  }
+  function go(passage) {
+    if (!sceneMap[passage]) throw new Error('Unknown passage: ' + passage);
+    if (inTwine) Engine.play(passage);
+    else {
+      offlineRoot.replaceChildren();
+      render(sceneMap[passage][0], sceneMap[passage][1], offlineRoot);
+    }
+  }
+  function stop() {
+    const s = fresh(); s.scene = 'stopped'; put(s);
+    go('Stopped');
+  }
+  function restart() {
+    const s = fresh(); s.notice = 'Restarting outside the library. This is a new version of events.';
+    put(s); go('Library');
+  }
+  function replay() {
+    const old = state();
+    if (!old.checkpoint) return restart();
+    const s = fresh();
+    s.initial = { ...old.checkpoint }; s.checkpoint = { ...old.checkpoint };
+    s.notice = 'Rewinding to the cafeteria. Your library choices stay the same; each character can still change their mind once.';
+    put(s); go('Cafeteria');
+  }
+  function response(who, stage, value) {
+    const s = state();
+    return story.choices[stage][who][stage === 'library' ? value : s.initial[who] + value];
+  }
+  function reveal(stage) {
+    const s = state(); const positions = stage === 'library' ? s.initial : s.final;
+    return '<div class="selection-reveal" aria-label="The chosen responses">' + [['noah', 'Noah'], ['lea', 'Léa']].map(([who, name]) => '<p><span class="speaker">' + name + '</span>' + escape(response(who, stage, positions[who])) + '</p>').join('') + '</div>';
+  }
+  function pairForm(stage) {
+    return '<form id="paired-choices" data-stage="' + stage + '" novalidate><div class="choices-grid">' + [['noah', 'Noah', 'N'], ['lea', 'Léa', 'L']].map(([who, name, initial]) => '<fieldset><legend><span class="character-tag" aria-hidden="true">' + initial + '</span>' + (stage === 'library' ? 'What does ' + name + ' say?' : 'How does ' + name + ' respond?') + '</legend>' + ['W', 'U'].map(value => '<label class="option"><input type="radio" name="' + who + '" value="' + value + '" required><span>' + escape(response(who, stage, value)) + '</span></label>').join('') + '<label class="option exit-option"><input type="radio" name="' + who + '" value="STOP"><span>Stop the game</span></label></fieldset>').join('') + '</div><p class="error" id="form-error" role="alert" hidden></p><div class="form-footer"><p>Choose one response for each character. Both choices will be revealed together.</p><button type="submit" class="primary">' + (stage === 'library' ? 'Continue together' : 'Reveal their responses') + ' <span aria-hidden="true">→</span></button></div></form>';
+  }
+  function menu() {
+    return '<section class="end-menu"><h2>The story has ended.<br>What would you like to do?</h2><div class="menu-grid">' + button(session.previous ? 'Compare this ending with the previous one' : 'Discuss the choices and ending', 'discuss', '') + button('Replay from the cafeteria with different choices', 'replay', '') + button('Restart from outside the library', 'restart', '') + button('Stop the game', 'stop', '') + '</div></section>';
+  }
+  function summary(record, label) {
+    const end = story.endings[record.ending];
+    return '<section><p class="eyebrow">' + escape(label) + '</p><h2>' + escape(end.title) + '</h2>' + ['noah', 'lea'].map(who => '<p><strong>' + (who === 'noah' ? 'Noah' : 'Léa') + '</strong><br>' + (record.initial[who] === 'W' ? 'Initially willing to repair' : 'Initially unwilling to repair') + '; ' + (record.initial[who] === record.final[who] ? 'maintained that position.' : 'changed their mind.') + '</p>').join('') + '<p>' + escape(story.routes.find(r => r.id === record.route).text) + '</p>' + end.outcome.map(p => '<p>' + escape(p) + '</p>').join('') + '</section>';
+  }
+  function render(mode, arg, target) {
+    const s = state(); s.scene = mode;
+    let content = '', step = 0;
+    if (mode === 'start') {
+      content = '<section class="hero"><p class="eyebrow">An interactive story · Ages 12–16</p><h1>The parallel<br>group chat.</h1><p class="lead">A private message was shared. A new group left someone out. Now Noah and Léa have to decide what happens next.</p><div class="button-row">' + button('Begin the story →', 'begin', 'primary') + '</div></section><div class="intro-grid"><section><h2>Two perspectives.</h2><p>You choose both Noah’s and Léa’s responses. At the library, choose their first reactions. In the cafeteria, each can change their mind once.</p></section><section><h2>Space to try again.</h2><p>There is no score. Explore the consequences, discuss what happened, or replay with different choices. You can stop at any time.</p></section></div><details><summary>Before the meeting</summary>' + paragraphs(story.setting) + '</details><details><summary>Meet the characters</summary><div class="cast-grid">' + story.cast.map(c => '<section><h3>' + escape(c.name) + '</h3><p>' + escape(c.knowledge) + '</p></section>').join('') + '</div></details>';
+    } else if (mode === 'library') {
+      step = 1;
+      const intro = story.intro.slice(1, -1);
+      content = '<p class="eyebrow">Friday · 7:35 · Outside the school library</p><h1 class="scene-heading">Before class.</h1>' + (s.notice ? '<p class="notice" role="status">' + escape(s.notice) + '</p>' : '') + '<div class="story">' + paragraphs(intro) + '</div><h2 class="decision-title">Choose their first responses.</h2><p class="note">You control both characters. Each will have one opportunity to change their mind later. Selecting Stop the game in either question ends the game.</p>' + pairForm('library');
+      s.notice = '';
+    } else if (mode === 'bridge') {
+      if (!s.checkpoint || s.initial.noah + s.initial.lea !== arg) return restart();
+      step = 1;
+      content = '<p class="eyebrow">Outside the library</p><h1 class="scene-heading">The conversation continues.</h1>' + reveal('library') + '<div class="story">' + paragraphs(story.bridges[arg]) + '</div><div class="button-row">' + button('Continue to the cafeteria →', 'cafeteria', 'primary') + '</div>';
+    } else if (mode === 'cafeteria') {
+      if (!s.checkpoint) return restart();
+      step = 2;
+      let context = '';
+      if (s.initial.noah === 'W' && s.initial.lea === 'W') context = 'Both characters were willing to repair the situation.';
+      else if (s.initial.noah === 'U' && s.initial.lea === 'U') context = 'Neither character was initially willing to repair the situation.';
+      else context = (s.initial.noah === 'W' ? 'Noah was willing to repair the situation. Léa was not.' : 'Léa was willing to repair the situation. Noah was not.');
+      const seating = { WW: 'They sit beside each other when Sam waves them over.', WU: 'They head to the cafeteria separately.', UW: 'Léa heads towards the cafeteria. Noah follows a few steps behind.', UU: 'They arrive separately and sit apart.' }[s.initial.noah + s.initial.lea];
+      const lines = story.cafeteria.slice(1);
+      content = '<p class="eyebrow">Friday · Before the 7:45 science meeting</p><h1 class="scene-heading">Another notification.</h1>' + (s.notice ? '<p class="notice" role="status">' + escape(s.notice) + '</p>' : '') + '<div class="story">' + para(seating) + paragraphs(lines.slice(0, 3)) + '<div class="chat" aria-label="Messages in the parallel group"><div class="chat-head">Class 3B — no drama 🤫</div><div class="chat-body"><p class="chat-bubble">' + escape(lines[3]) + '</p><p class="reactions">😂 &nbsp; 2 reactions</p><p class="chat-reply">“Can we stop?”</p></div></div>' + paragraphs(lines.slice(5)) + '</div><h2 class="decision-title">What happens now?</h2><p class="note">' + escape(context) + ' Now each can maintain that position or use their one change of mind. These choices lead to the ending.</p>' + pairForm('cafeteria');
+      s.notice = '';
+    } else if (mode === 'route') {
+      if (!s.route || s.route !== arg) return restart();
+      step = 2;
+      const r = story.routes.find(row => row.id === s.route);
+      content = '<p class="eyebrow">At the cafeteria table</p><h1 class="scene-heading">Their responses.</h1>' + reveal('cafeteria') + '<p class="route-reflection">' + escape(r.text) + '</p><div class="button-row">' + button('See what follows →', 'ending', 'primary') + '</div>';
+    } else if (mode === 'ending') {
+      if (!s.route || s.ending !== arg) return restart();
+      step = 3;
+      if (!s.recorded) {
+        session.previous = session.current;
+        session.current = { initial: { ...s.initial }, final: { ...s.final }, route: s.route, ending: s.ending };
+        s.recorded = true;
+      }
+      const end = story.endings[arg];
+      content = '<p class="ending-label">An ending</p><h1 class="scene-heading">' + escape(end.title) + '</h1><div class="story">' + paragraphs(end.scene) + end.closing.map(p => '<p class="closing">' + escape(p) + '</p>').join('') + '<section class="outcome"><h2>What has changed</h2>' + paragraphs(end.outcome) + '</section></div>' + menu();
+    } else if (mode === 'discussion') {
+      if (!s.ending) return restart();
+      step = 3;
+      content = '<p class="eyebrow">Out of character</p><h1 class="scene-heading">' + (session.previous ? 'Two versions of the same morning.' : 'Let’s discuss.') + '</h1><p class="note">Consider what the characters changed and what remained beyond their control. There are no points or grades.</p>' + (session.current ? '<div class="compare">' + (session.previous ? summary(session.previous, 'Previous version') : '') + summary(session.current, 'This version') + '</div>' : '') + '<ol class="discussion-list">' + story.prompts.map(p => '<li>' + escape(p.replace(/^“|”$/g, '')) + '</li>').join('') + '</ol><div class="button-row">' + button('Return to the ending', 'ending', 'primary') + button('Replay from the cafeteria', 'replay') + button('Restart from the library', 'restart') + button('Stop the game', 'stop') + '</div>';
+    } else if (mode === 'stopped') {
+      content = '<section class="stopped"><p class="eyebrow">Out of character</p><h1>The game has stopped.</h1><p>We’re out of character.</p></section>';
+    } else throw new Error('Unknown scene: ' + mode);
+
+    const root = document.createElement('div');
+    root.className = 'pgc-app'; root.innerHTML = shell(content, step, mode === 'stopped');
+    target.appendChild(root); currentRoot = root;
+    root.querySelectorAll('[data-action]').forEach(el => el.addEventListener('click', () => action(el.dataset.action)));
+    const form = root.querySelector('#paired-choices');
+    if (form) {
+      form.addEventListener('change', event => { if (event.target.value === 'STOP') stop(); });
+      form.addEventListener('submit', event => {
+        event.preventDefault();
+        const fields = new FormData(form);
+        const noah = fields.get('noah'), lea = fields.get('lea');
+        if (noah === 'STOP' || lea === 'STOP') return stop();
+        if (!['W', 'U'].includes(noah) || !['W', 'U'].includes(lea)) {
+          const error = root.querySelector('#form-error'); error.hidden = false;
+          error.textContent = 'Choose one response for both Noah and Léa before continuing.';
+          form.querySelector('input[name="' + (!noah ? 'noah' : 'lea') + '"]').focus();
+          return;
+        }
+        const st = state();
+        if (form.dataset.stage === 'library') {
+          st.initial = { noah, lea }; st.checkpoint = { noah, lea };
+          go('Bridge ' + noah + lea);
+        } else {
+          st.final = { noah, lea };
+          st.changes = { noah: Number(noah !== st.initial.noah), lea: Number(lea !== st.initial.lea) };
+          const changes = st.changes.noah ? (st.changes.lea ? 'Both' : 'Noah') : (st.changes.lea ? 'Léa' : 'Neither');
+          const r = story.routes.find(row => row.initial === st.initial.noah + st.initial.lea && row.changes === changes);
+          if (!r) throw new Error('No route for this pair of decisions');
+          st.route = r.id; st.ending = r.ending;
+          go('Route ' + String(r.id).padStart(2, '0'));
+        }
+      });
+    }
+    requestAnimationFrame(() => {
+      if (currentRoot !== root) return;
+      window.scrollTo(0, 0);
+      const title = root.querySelector('h1');
+      if (title) { title.tabIndex = -1; title.focus({ preventScroll: true }); }
+    });
+  }
+  function action(name) {
+    if (state().scene === 'stopped') return;
+    if (name === 'stop') return stop();
+    if (name === 'begin') { put(fresh()); return go('Library'); }
+    if (name === 'cafeteria') return go('Cafeteria');
+    if (name === 'ending') return go('Ending ' + state().ending);
+    if (name === 'replay') return replay();
+    if (name === 'restart') return restart();
+    if (name === 'discuss') return go('Discussion');
+  }
+
+  const app = {
+    render,
+    startOffline(root) { offlineRoot = root; put(fresh()); go('Start'); },
+    snapshot() { return JSON.parse(JSON.stringify(state())); },
+    getSession() { return JSON.parse(JSON.stringify(session)); }
+  };
+  window.PGC = app;
+  if (inTwine) {
+    Config.history.controls = false;
+    Config.history.maxStates = 1;
+    setup.PGC = app;
+    Macro.add('pgc', { handler() { app.render(this.args[0], this.args[1], this.output); } });
+  }
+}());
+
+
+:: Start [nobr] {"position": "400,0", "size": "220,100"}
+<<pgc "start">>
+/% Map links for the Twine editor; navigation is handled by the paired forms.
+[[Library]]
+[[Stopped]]
+%/
+
+:: Library [nobr] {"position": "400,150", "size": "220,100"}
+<<pgc "library">>
+/% Map links for the Twine editor; navigation is handled by the paired forms.
+[[Bridge WW]]
+[[Bridge WU]]
+[[Bridge UW]]
+[[Bridge UU]]
+[[Stopped]]
+%/
+
+:: Bridge WW [nobr] {"position": "0,300", "size": "220,100"}
+<<pgc "bridge" "WW">>
+/% Map links for the Twine editor; navigation is handled by the paired forms.
+[[Cafeteria]]
+[[Stopped]]
+%/
+
+:: Bridge WU [nobr] {"position": "260,300", "size": "220,100"}
+<<pgc "bridge" "WU">>
+/% Map links for the Twine editor; navigation is handled by the paired forms.
+[[Cafeteria]]
+[[Stopped]]
+%/
+
+:: Bridge UW [nobr] {"position": "520,300", "size": "220,100"}
+<<pgc "bridge" "UW">>
+/% Map links for the Twine editor; navigation is handled by the paired forms.
+[[Cafeteria]]
+[[Stopped]]
+%/
+
+:: Bridge UU [nobr] {"position": "780,300", "size": "220,100"}
+<<pgc "bridge" "UU">>
+/% Map links for the Twine editor; navigation is handled by the paired forms.
+[[Cafeteria]]
+[[Stopped]]
+%/
+
+:: Cafeteria [nobr] {"position": "400,470", "size": "220,100"}
+<<pgc "cafeteria">>
+/% Map links for the Twine editor; navigation is handled by the paired forms.
+[[Route 01]]
+[[Route 02]]
+[[Route 03]]
+[[Route 04]]
+[[Route 05]]
+[[Route 06]]
+[[Route 07]]
+[[Route 08]]
+[[Route 09]]
+[[Route 10]]
+[[Route 11]]
+[[Route 12]]
+[[Route 13]]
+[[Route 14]]
+[[Route 15]]
+[[Route 16]]
+[[Stopped]]
+%/
+
+:: Route 01 [nobr] {"position": "0,650", "size": "220,100"}
+<<pgc "route" 1>>
+/% Map links for the Twine editor; navigation is handled by the paired forms.
+[[Ending A]]
+[[Stopped]]
+%/
+
+:: Route 02 [nobr] {"position": "260,650", "size": "220,100"}
+<<pgc "route" 2>>
+/% Map links for the Twine editor; navigation is handled by the paired forms.
+[[Ending C]]
+[[Stopped]]
+%/
+
+:: Route 03 [nobr] {"position": "520,650", "size": "220,100"}
+<<pgc "route" 3>>
+/% Map links for the Twine editor; navigation is handled by the paired forms.
+[[Ending B]]
+[[Stopped]]
+%/
+
+:: Route 04 [nobr] {"position": "780,650", "size": "220,100"}
+<<pgc "route" 4>>
+/% Map links for the Twine editor; navigation is handled by the paired forms.
+[[Ending D]]
+[[Stopped]]
+%/
+
+:: Route 05 [nobr] {"position": "0,810", "size": "220,100"}
+<<pgc "route" 5>>
+/% Map links for the Twine editor; navigation is handled by the paired forms.
+[[Ending B]]
+[[Stopped]]
+%/
+
+:: Route 06 [nobr] {"position": "260,810", "size": "220,100"}
+<<pgc "route" 6>>
+/% Map links for the Twine editor; navigation is handled by the paired forms.
+[[Ending D]]
+[[Stopped]]
+%/
+
+:: Route 07 [nobr] {"position": "520,810", "size": "220,100"}
+<<pgc "route" 7>>
+/% Map links for the Twine editor; navigation is handled by the paired forms.
+[[Ending A]]
+[[Stopped]]
+%/
+
+:: Route 08 [nobr] {"position": "780,810", "size": "220,100"}
+<<pgc "route" 8>>
+/% Map links for the Twine editor; navigation is handled by the paired forms.
+[[Ending C]]
+[[Stopped]]
+%/
+
+:: Route 09 [nobr] {"position": "0,970", "size": "220,100"}
+<<pgc "route" 9>>
+/% Map links for the Twine editor; navigation is handled by the paired forms.
+[[Ending C]]
+[[Stopped]]
+%/
+
+:: Route 10 [nobr] {"position": "260,970", "size": "220,100"}
+<<pgc "route" 10>>
+/% Map links for the Twine editor; navigation is handled by the paired forms.
+[[Ending A]]
+[[Stopped]]
+%/
+
+:: Route 11 [nobr] {"position": "520,970", "size": "220,100"}
+<<pgc "route" 11>>
+/% Map links for the Twine editor; navigation is handled by the paired forms.
+[[Ending D]]
+[[Stopped]]
+%/
+
+:: Route 12 [nobr] {"position": "780,970", "size": "220,100"}
+<<pgc "route" 12>>
+/% Map links for the Twine editor; navigation is handled by the paired forms.
+[[Ending B]]
+[[Stopped]]
+%/
+
+:: Route 13 [nobr] {"position": "0,1130", "size": "220,100"}
+<<pgc "route" 13>>
+/% Map links for the Twine editor; navigation is handled by the paired forms.
+[[Ending D]]
+[[Stopped]]
+%/
+
+:: Route 14 [nobr] {"position": "260,1130", "size": "220,100"}
+<<pgc "route" 14>>
+/% Map links for the Twine editor; navigation is handled by the paired forms.
+[[Ending B]]
+[[Stopped]]
+%/
+
+:: Route 15 [nobr] {"position": "520,1130", "size": "220,100"}
+<<pgc "route" 15>>
+/% Map links for the Twine editor; navigation is handled by the paired forms.
+[[Ending C]]
+[[Stopped]]
+%/
+
+:: Route 16 [nobr] {"position": "780,1130", "size": "220,100"}
+<<pgc "route" 16>>
+/% Map links for the Twine editor; navigation is handled by the paired forms.
+[[Ending A]]
+[[Stopped]]
+%/
+
+:: Ending A [nobr] {"position": "0,1350", "size": "220,100"}
+<<pgc "ending" "A">>
+/% Map links for the Twine editor; navigation is handled by the paired forms.
+[[Discussion]]
+[[Cafeteria]]
+[[Library]]
+[[Stopped]]
+%/
+
+:: Ending B [nobr] {"position": "260,1350", "size": "220,100"}
+<<pgc "ending" "B">>
+/% Map links for the Twine editor; navigation is handled by the paired forms.
+[[Discussion]]
+[[Cafeteria]]
+[[Library]]
+[[Stopped]]
+%/
+
+:: Ending C [nobr] {"position": "520,1350", "size": "220,100"}
+<<pgc "ending" "C">>
+/% Map links for the Twine editor; navigation is handled by the paired forms.
+[[Discussion]]
+[[Cafeteria]]
+[[Library]]
+[[Stopped]]
+%/
+
+:: Ending D [nobr] {"position": "780,1350", "size": "220,100"}
+<<pgc "ending" "D">>
+/% Map links for the Twine editor; navigation is handled by the paired forms.
+[[Discussion]]
+[[Cafeteria]]
+[[Library]]
+[[Stopped]]
+%/
+
+:: Discussion [nobr] {"position": "400,1530", "size": "220,100"}
+<<pgc "discussion">>
+/% Map links for the Twine editor; navigation is handled by the paired forms.
+[[Cafeteria]]
+[[Library]]
+[[Stopped]]
+%/
+
+:: Stopped [nobr] {"position": "1150,150", "size": "220,100"}
+<<pgc "stopped">>
+

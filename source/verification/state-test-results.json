@@ -1,0 +1,13 @@
+{
+  "completePlaythroughs": 32,
+  "offlineRoutes": 16,
+  "sugarCubeApiAdapterRoutes": 16,
+  "stopCases": 30,
+  "formValidation": "passed",
+  "atomicDecisions": "passed",
+  "replayReset": "passed",
+  "restart": "passed",
+  "endingComparison": "passed",
+  "actualBrowserRendering": "not run: Chromium socket creation is restricted",
+  "actualSugarCubeDistribution": "not available in this environment; adapter exercised with public API host"
+}
