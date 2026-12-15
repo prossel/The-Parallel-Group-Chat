@@ -82,7 +82,9 @@ node tests/state-tests.cjs
 ```
 
 The outputs appear in `source/dist`. When publishing for the launcher, keep
-`icon.svg` beside `The_Parallel_Group_Chat.html` so the launcher can discover it.
+`icon.svg`, `experience.json` and `preview.webp` beside
+`The_Parallel_Group_Chat.html`. The launcher discovers the icon from the HTML
+and reads the Feed cover URL from `experience.json`.
 The original Word document is not required
 to rebuild. Its filename and SHA-256 hash are recorded in `src/story.json` for
 provenance; the design document itself is not included in this archive.

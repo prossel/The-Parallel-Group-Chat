@@ -38,7 +38,8 @@ __STORYDATA__
 </body></html>'''
 compiled=template.replace('__CSS__',css).replace('__STORYDATA__',storydata).replace('__JS__',embedded)
 (ROOT/'dist/The_Parallel_Group_Chat.html').write_text(compiled)
-copyfile(ROOT.parent / 'icon.svg', ROOT / 'dist/icon.svg')
+for filename in ('icon.svg', 'experience.json', 'preview.webp'):
+    copyfile(ROOT.parent / filename, ROOT / 'dist' / filename)
 twee=':: StoryTitle\n'+data['title']+'\n\n:: StoryData\n'+json.dumps({'ifid':ifid,'format':'SugarCube','format-version':'2.37.3','start':'Start','tag-colors':{}},indent=2)+'\n\n:: StoryStylesheet [stylesheet]\n'+css+'\n\n:: StoryScript [script]\n'+embedded+'\n\n'
 for p in passages:twee+=':: '+p['name']+' [nobr] '+json.dumps({'position':p['position'],'size':'220,100'})+'\n'+p['text']+'\n\n'
 (ROOT/'dist/The_Parallel_Group_Chat.twee').write_text(twee)
