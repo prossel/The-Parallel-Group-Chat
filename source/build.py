@@ -1,5 +1,6 @@
 """Build the offline player and Twine source from src/story.json using Python 3."""
 from pathlib import Path
+from shutil import copyfile
 import json, html, hashlib, zipfile
 ROOT = Path(__file__).resolve().parent
 data=json.loads((ROOT/"src/story.json").read_text())
@@ -29,7 +30,7 @@ storydata+='<script role="script" id="twine-user-script" type="text/twine-javasc
 for i,p in enumerate(passages,1):storydata+=f'<tw-passagedata pid="{i}" name="{html.escape(p["name"])}" tags="nobr" position="{p["position"]}" size="220,100">{html.escape(p["text"])}</tw-passagedata>\n'
 storydata+='</tw-storydata>'
 template='''<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>The Parallel Group Chat</title><style>__CSS__</style></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>The Parallel Group Chat</title><link rel="icon" href="./icon.svg" type="image/svg+xml" sizes="any"><style>__CSS__</style></head>
 <body><noscript>This game needs JavaScript. Enable it, then reopen this file.</noscript><main id="offline-root"></main>
 __STORYDATA__
 <script>__JS__</script>
@@ -37,6 +38,7 @@ __STORYDATA__
 </body></html>'''
 compiled=template.replace('__CSS__',css).replace('__STORYDATA__',storydata).replace('__JS__',embedded)
 (ROOT/'dist/The_Parallel_Group_Chat.html').write_text(compiled)
+copyfile(ROOT.parent / 'icon.svg', ROOT / 'dist/icon.svg')
 twee=':: StoryTitle\n'+data['title']+'\n\n:: StoryData\n'+json.dumps({'ifid':ifid,'format':'SugarCube','format-version':'2.37.3','start':'Start','tag-colors':{}},indent=2)+'\n\n:: StoryStylesheet [stylesheet]\n'+css+'\n\n:: StoryScript [script]\n'+embedded+'\n\n'
 for p in passages:twee+=':: '+p['name']+' [nobr] '+json.dumps({'position':p['position'],'size':'220,100'})+'\n'+p['text']+'\n\n'
 (ROOT/'dist/The_Parallel_Group_Chat.twee').write_text(twee)

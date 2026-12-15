@@ -81,7 +81,9 @@ python3 build.py
 node tests/state-tests.cjs
 ```
 
-The outputs appear in `source/dist`. The original Word document is not required
+The outputs appear in `source/dist`. When publishing for the launcher, keep
+`icon.svg` beside `The_Parallel_Group_Chat.html` so the launcher can discover it.
+The original Word document is not required
 to rebuild. Its filename and SHA-256 hash are recorded in `src/story.json` for
 provenance; the design document itself is not included in this archive.
 
